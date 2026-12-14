@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>  <!--
+    Lilly Polavi
+    WEB 200
+    Assignment 3
+    -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <p id="cent10"></p>
+
+    <p id="fahr212"></p>
+
+    <p id="mtok"></p>
+    <p id="ktom"></p>
+
+    <script>
+        const c10 = 10;
+        const f212 = 212;
+
+        const C10 = document.getElementById("cent10");
+        const F212 = document.getElementById("fahr212");
+
+        const mk = document.getElementById("mtok");
+        const km = document.getElementById("ktom")
+
+        function cToF( n ) {
+            return ((n * 9.0 / 5.0) + 32.0);
+        }
+
+        function fToC(n){
+            return ((n-32)*5.0 / 9.0);
+        }
+
+        function mToK(n){
+            return(n *1.609);
+        }
+
+        function kToM(n){
+            return(n / 1.609);
+        }
+
+        console.log(cToF(10));
+        C10.innerText = "10 centigrade = " + cToF(10) + " in Fahrenheit";
+        F212.innerText = "212 Fahrenheit = " + fToC(212) + " in centigrade";
+
+        mtok.innerText = "50 miles = " + mToK(50) + " kilometers";
+        ktom.innerText = "100 kilometers = " + kToM(100) + " miles";
+
+
+    </script>
+    
+</body>
+</html>
