@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <!--
+    Lilly Polavi
+    WEB 200
+    Assignment 2
+    -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jweb200/assignment2</title>
+  
+</head>
+<body>
+
+  <h2>JavaScript Variables Output</h2>
+  <div id="output" class="box"></div>
+
+  <script>
+    // Declaring variables using var, let, and const
+
+    // var is a legacy method for defining variable which ignores block scope
+    var text = "ABCD";          // String
+
+
+    // let respects block scope, but does not allow redeclaration
+    let num = 42;               // Number
+
+
+    // Contst for values that do not change
+    const bool = true;          // Boolean
+
+    // Building the HTML string to display the values and their types
+    let show= `
+      <p><strong>String (var):</strong> ${text}</p>
+      <p><strong>Number (let):</strong> ${num}</p>
+      <p><strong>Boolean (const):</strong> ${bool}</p>
+    `;
+
+    // Displaying all values on the page using innerHTML
+    document.getElementById("output").innerHTML = show;
+  </script>
+
+</body>
+</html>
