@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+    Lilly Polavi
+    WEB 200
+    Assignment 1
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <div id="comment"></div>
+    <script>
+        // document write plain text
+        document.write("Hello World!");
+
+        // document write an HTML element 
+        document.write("<h3> A header 3 text </h3>");
+
+        // console log - writes to the console window
+        console.log("Information that can be used to debug code");
+
+        //user innerHTML to add text to a given HTML element
+        const info = document.getElementById("comment");
+        info.innerHTML = "<h2>Text added by using innerHTML</h2>";
+
+    </script>
+</body>
+</html>
