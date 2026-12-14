@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!--
+     <!--
     Lilly Polavi
     WEB 200
     Assignment 7
@@ -11,8 +11,11 @@
     <title>Document</title>
 </head>
 <body>
-
+    <h4> While loop multiplication tabe</h4>
     <div id="table-container"></div>
+
+    <h4> While loop multiplication tabe with break and continue</h4>
+    <div id="table-container2"></div>
     <script>
         const size = 10;
 let tableHTML = "<table>";
@@ -21,6 +24,7 @@ while (row <= size) {
   tableHTML += "<tr>";
   for (let col = 1; col <= size; col++) {
     tableHTML += `<td>${row * col}</td>`;
+    
   }
   tableHTML += "</tr>";
   row++;
@@ -30,7 +34,33 @@ tableHTML += "</table>";
 
 // Insert into an existing HTML element
 document.getElementById("table-container").innerHTML = tableHTML;
-    </script>
+
+
+//----------------------------------
+let row2 = 1;
+let tableHTML2 = "<table>";
+while (row2 <= size) {
+  tableHTML2 += "<tr>";
+    // break exists the loop altogether
+    if(row2>=6) break;
+  for (let col = 1; col <= size; col++) {
+    // Continue skips the rest of the current ittiration and goes to the next
+    if(col>=6) continue;
+    tableHTML2 += `<td>${row2 * col}</td>`;
     
+  }
+  tableHTML2 += "</tr>";
+  row2++;
+}
+
+tableHTML2 += "</table>";
+
+document.getElementById("table-container2").innerHTML = tableHTML2;
+
+//----------------------------------
+
+
+    </script>
+
 </body>
 </html>
