@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <!--
+    Lilly Polavi
+    WEB 200
+    Assignment 4
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <div id="mul"></div>
+
+    <div id="add"></div>
+
+    <div id="sub"></div>
+
+    <script>
+
+        // basic function
+        function add(n,m){
+            return n + m;
+        }
+
+        // function expression
+        const mul = function(n,m){
+            return n * m;
+        }
+
+        // arrow function
+        const sub = (a, b) => {
+            return a - b;
+        };
+
+        document.getElementById("mul").innerText = "12 * 13 =  " + mul(12,13);
+
+        document.getElementById("add").innerText = "150 + 6 =  " + add(150, 6);
+
+        document.getElementById("sub").innerText = "200 - 44 = " + sub(200,44);
+
+    </script>
+</body>
+</html>
