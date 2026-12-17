@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <!--
+    Lilly Polavi
+    WEB 200
+    Assignment 8
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- HTML Element that will contain the generated table -->
+    <div id="table-container"></div>
+    <script>
+        const size = 10;
+let tableHTML = "<table>";
+
+for (let row = 1; row <= size; row++) {
+  tableHTML += "<tr>";
+  for (let col = 1; col <= size; col++) {
+    tableHTML += `<td>${row * col}</td>`;
+  }
+  tableHTML += "</tr>";
+}
+
+tableHTML += "</table>";
+
+// Insert into an HTML element
+document.getElementById("table-container").innerHTML = tableHTML;
+
+    </script>
+</body>
+</html>
