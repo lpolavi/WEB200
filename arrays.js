@@ -1,7 +1,7 @@
-// Dataet array
+// Datset array
 let items = ["Hat", "shoes","glasses"];
 
-// Add inpuut item to array
+// Add input item to array
 function addItem() {
     const input = document.getElementById("inputItem");
     if (input.value.trim() !== "") {
