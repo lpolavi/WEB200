@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+         <!--
+    Lilly Polavi
+    WEB 200
+    Assignment 12
+    -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Pizza</title>
+  <script src="pizza.js" defer></script>
+
+</head>
+<body style="padding-left: 30px">
+  <h1>Order a Pizza</h1>
+
+  <form id="pizza-form">
+    <fieldset style="width: 500px; box-sizing: border-box;">
+      <legend>Crust Type</legend>
+      <label class="option">
+        <input type="radio" name="crust" value="Regular" checked />
+        Regular
+      </label>
+      <label class="option">
+        <input type="radio" name="crust" value="Deep dish" required />
+        Deep dish
+      </label>
+      <label class="option">
+        <input type="radio" name="crust" value="Thin" />
+        Thin crust
+      </label>
+    </fieldset>
+
+    <fieldset style="width: 500px; box-sizing: border-box;">
+      <legend>Toppings</legend>
+      <label class="option">
+        <input type="checkbox" name="toppings" value="Pepperoni" />
+        Pepperoni
+      </label>
